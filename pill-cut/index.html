@@ -26,10 +26,11 @@
   body{
     margin:0; background:var(--paper); color:var(--ink);
     font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Pretendard","Malgun Gothic","Noto Sans KR",system-ui,sans-serif;
-    font-size:15px; line-height:1.62; letter-spacing:-.01em;
+    font-size:15px; line-height:1.62; letter-spacing:-.01em; word-break:keep-all;
     overflow-x:hidden; -webkit-font-smoothing:antialiased;
-    padding-bottom:0;
+    padding-bottom:76px;
   }
+  .out pre{word-break:break-word}
   img,svg{max-width:100%}
   button{font:inherit; color:inherit; cursor:pointer; border:0; background:none}
   a{color:inherit; text-decoration:none}
@@ -76,8 +77,8 @@
   .chip .dot{width:6px; height:6px; border-radius:50%; background:#E4BE63; box-shadow:0 0 0 3px rgba(228,190,99,.18)}
 
   h1{
-    margin:0 0 14px; font-size:27px; line-height:1.36; font-weight:800; letter-spacing:-.035em;
-    color:#FFFFFF;
+    margin:0 0 14px; font-size:26px; line-height:1.4; font-weight:800; letter-spacing:-.04em;
+    color:#FFFFFF; word-break:keep-all;
   }
   h1 .hl{
     background:linear-gradient(transparent 62%, rgba(201,162,39,.34) 62%);
